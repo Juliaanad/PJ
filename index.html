@@ -5112,15 +5112,22 @@ body>nav{
 
   <!-- CERTIFICATES: immediately below hero -->
   <section id="certificates" aria-label="Professional certifications">
-    <div class="section-inner">
-      <div class="canva-carousel-wrap certs-band full-bleed-dark">
-        <p class="section-label" style="margin-bottom:0.4rem;">Certificates</p>
-        
-        <div class="swipe-hint">Swipe for more <span aria-hidden="true">&rarr;</span></div>
-        <div class="carousel-scroller">
-        <button type="button" class="carousel-nav prev" aria-label="Previous certificates" hidden>&#8592;</button>
-        <button type="button" class="carousel-nav next" aria-label="Next certificates">&#8594;</button>
-        <div class="canva-carousel certs">
+<style>
+#certificates .cert-category{margin:24px 0 32px}
+#certificates .cert-category h3{font-size:clamp(19px,2vw,26px);color:#1a4530;margin:0 0 6px}
+#certificates .cert-category-note{color:#365744;font-size:14px;margin:0 0 14px}
+#certificates .cert-category .canva-carousel.certs{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))!important;gap:14px!important;overflow:visible!important}
+#certificates .cert-category .canva-slide-wide{width:100%!important;max-width:390px!important;min-width:0!important}
+</style>
+<div class="section-inner"><div class="canva-carousel-wrap certs-band full-bleed-dark"><p class="section-label">Certificates</p>
+<div class="cert-category"><h3>Project Management</h3><p class="cert-category-note">Google / Coursera professional program · In progress (2 of 7 courses completed); ClickUp credentials</p><div class="carousel-scroller"><div class="canva-carousel certs">          <div class="canva-slide-wide coursera-private-cert">
+            <div class="meta-cert-crop">
+              <canvas data-certificate-pdf="PM.pdf" role="img" aria-label="Foundations of Project Management course certificate from Google and Coursera"></canvas>
+              <a class="meta-cert-pdf-fallback" href="PM.pdf" target="_blank" rel="noopener">View certificate PDF ↗</a>
+            </div>
+            <div class="canva-slide-label">Google / Coursera: Foundations of Project Management</div>
+          </div>
+<div class="canva-slide-wide"><div class="canva-slide-label">Google / Coursera: Project Initiation: Starting a Successful Project</div><p style="padding:16px;text-align:center">Completed · Certificate PDF not yet uploaded</p></div>
           <div class="canva-slide-wide">
             <img src="ClickUp%20Novice%20Certificate.jpg" alt="ClickUp: Novice Certified" />
             <div class="canva-slide-label">ClickUp: Novice Certified</div>
@@ -5128,16 +5135,8 @@ body>nav{
           <div class="canva-slide-wide">
             <img src="ClickUp%20Brain%20Certificate.jpg" alt="ClickUp: Brain Expert Certified" />
             <div class="canva-slide-label">ClickUp: Brain Expert Certified</div>
-          </div>
-          <div class="canva-slide-wide">
-            <img src="SOP%20previous%20works.JPG" alt="Udemy: Executive Business Assistant Certificate" />
-            <div class="canva-slide-label">Udemy: Executive Business Assistant Certificate</div>
-          </div>
-          <div class="canva-slide-wide">
-            <img src="Hubspot%20Certificate.png" alt="HubSpot: Sales Hub Software Certified" />
-            <div class="canva-slide-label">HubSpot: Sales Hub Software Certified</div>
-          </div>
-          <div class="canva-slide-wide coursera-private-cert">
+          </div></div></div></div>
+<div class="cert-category"><h3>Digital & Social Media Marketing</h3><p class="cert-category-note">Meta / Coursera professional program · In progress (4 of 6 courses completed)</p><div class="carousel-scroller"><div class="canva-carousel certs">          <div class="canva-slide-wide coursera-private-cert">
             <div class="meta-cert-crop"><canvas id="meta-certificate-canvas" data-certificate-pdf="Coursera%2031U8SXSQZE4U.pdf" role="img" aria-label="Meta Coursera Introduction to Social Media Marketing certificate"></canvas><a class="meta-cert-pdf-fallback" href="Coursera%2031U8SXSQZE4U.pdf" target="_blank" rel="noopener">View original certificate PDF ↗</a></div>
             <div class="canva-slide-label">Meta / Coursera: Introduction to Social Media Marketing</div>
           </div>
@@ -5148,18 +5147,17 @@ body>nav{
             </div>
             <div class="canva-slide-label">Meta / Coursera: Social Media Management</div>
           </div>
-          <div class="canva-slide-wide coursera-private-cert">
-            <div class="meta-cert-crop">
-              <canvas data-certificate-pdf="PM.pdf" role="img" aria-label="Foundations of Project Management course certificate from Google and Coursera"></canvas>
-              <a class="meta-cert-pdf-fallback" href="PM.pdf" target="_blank" rel="noopener">View certificate PDF ↗</a>
-            </div>
-            <div class="canva-slide-label">Google / Coursera: Foundations of Project Management</div>
-          </div>
-        </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="canva-slide-wide"><div class="canva-slide-label">Meta / Coursera: Advertising with Meta</div><p style="padding:16px;text-align:center">Completed · Certificate PDF not yet uploaded</p></div>
+<div class="canva-slide-wide"><div class="canva-slide-label">Meta / Coursera: Measure and Optimize Social Media Marketing Campaigns</div><p style="padding:16px;text-align:center">Completed · Certificate PDF not yet uploaded</p></div></div></div></div>
+<div class="cert-category"><h3>Executive Assistance</h3><p class="cert-category-note">Udemy</p><div class="carousel-scroller"><div class="canva-carousel certs">          <div class="canva-slide-wide">
+            <img src="SOP%20previous%20works.JPG" alt="Udemy: Executive Business Assistant Certificate" />
+            <div class="canva-slide-label">Udemy: Executive Business Assistant Certificate</div>
+          </div></div></div></div>
+<div class="cert-category"><h3>Sales & CRM</h3><p class="cert-category-note">HubSpot</p><div class="carousel-scroller"><div class="canva-carousel certs">          <div class="canva-slide-wide">
+            <img src="Hubspot%20Certificate.png" alt="HubSpot: Sales Hub Software Certified" />
+            <div class="canva-slide-label">HubSpot: Sales Hub Software Certified</div>
+          </div></div></div></div>
+</div></div></section>
 
   <!-- CONTACT -->
   <section id="contact" class="solo-work-contact">
