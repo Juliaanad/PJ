@@ -4796,7 +4796,24 @@ body>nav{
 #services .social-meta-popover-heading{font-size:14px!important;font-weight:800!important;color:#1a4530!important;margin-bottom:10px!important;display:flex!important;justify-content:space-between!important;}
 #services #social-meta-preview{display:block!important;width:100%!important;height:auto!important;max-height:200px!important;object-fit:contain!important;background:white!important;border:1px solid #edf0ed!important;border-radius:8px!important;}
 #services .social-meta-popover-link{display:block!important;width:max-content!important;margin:12px auto 0!important;padding:9px 18px!important;background:#1a4530!important;color:white!important;border-radius:999px!important;font-size:12px!important;font-weight:700!important;text-decoration:none!important;}
-@media(max-width:600px){#services .social-meta-popover{left:0!important;transform:translate(0,8px)!important;width:min(340px,86vw)!important;}#services .social-meta-service:hover .social-meta-popover,#services .social-meta-service:focus-within .social-meta-popover,#services .social-meta-service.meta-popover-open .social-meta-popover{transform:translate(0,0)!important;}}
+/* Fit certificate previews inside the phone viewport on either grid column. */
+@media (max-width: 760px) {
+  html { overflow-x: hidden; overscroll-behavior-x: none; }
+  #services .social-meta-popover {
+    left: 0 !important;
+    right: auto !important;
+    /* Account for both the page margin and the services section's 24px padding. */
+    width: min(340px, calc(100vw - 2 * (var(--site-page-margin) + 24px) - 2px)) !important;
+    transform: translateY(8px) !important;
+  }
+  #services .services-grid-four > .social-meta-service:nth-child(even) .social-meta-popover {
+    left: auto !important;
+    right: 0 !important;
+  }
+  #services .social-meta-service:is(:hover, :focus-within, .meta-popover-open) .social-meta-popover {
+    transform: none !important;
+  }
+}
 </style>
 <style>
 /* Certificate previews for Project Management and Executive Assistance cards. */
