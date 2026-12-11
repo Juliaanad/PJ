@@ -5522,10 +5522,17 @@ body>nav{
       if(!response.ok)throw new Error('Portfolio source unavailable');
       const source=new DOMParser().parseFromString(await response.text(),'text/html');
       const all=Array.from(source.querySelectorAll('img')).filter(img=>img.src.startsWith('data:image/'));
-      /* Exclude profile photo, "before" comparisons, reference images and zoomed crops. */
+      /* Keep these retired samples out of the public gallery. */
+      const retiredPhotos=new Set([
+        "before: an instagram grid with no plan or theme",
+        "after: the same feed, planned and designed by julia",
+        "the same lash appointment post designed by julia",
+        "before: the existing instagram feed of a skincare brand",
+        "after: a nine-post skincare feed for a gentle milk cleanser"
+      ]);
       const selected=all.filter(img=>{
         const alt=(img.getAttribute('alt')||'').toLowerCase();
-        return alt&&!alt.includes('mini pepper mushroom puff')&&!alt.includes('pepper mushroom puff')&&!alt.includes('cat in a frog hat')&&!alt.startsWith('zoom:')&&!alt.startsWith('a generic chatgpt')&&!alt.includes('reference photo');
+        return alt&&!retiredPhotos.has(alt)&&!alt.includes('mini pepper mushroom puff')&&!alt.includes('pepper mushroom puff')&&!alt.includes('cat in a frog hat')&&!alt.startsWith('zoom:')&&!alt.startsWith('a generic chatgpt')&&!alt.includes('reference photo');
       });
       if(!selected.length)throw new Error('No project images found');
       const fragment=document.createDocumentFragment();
