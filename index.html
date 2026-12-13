@@ -5761,5 +5761,18 @@ if (certificates.length) {
 #certificates .meta-specialization .meta-credential-panel .meta-cert-crop{flex:1!important;min-height:0!important;width:100%!important}
 #certificates .meta-credential-pair>.cert-category>.cert-category-note{order:2!important}
 @media(max-width:700px){#certificates .meta-credential-pair{grid-template-columns:minmax(0,1fr)!important}}
+</style><style>
+#certificates .meta-credential-pair{width:100%!important;max-width:none!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important;margin:12px 0 24px!important;justify-content:start!important}
+#certificates .meta-credential-pair>.cert-category{position:relative!important;display:flex!important;gap:6px!important}
+#certificates .meta-credential-pair>.cert-category>.meta-credential-panel{height:260px!important;min-height:260px!important;max-height:260px!important;padding:8px!important;flex:none!important}
+#certificates .meta-credential-pair .meta-credential-panel>div[style*="150px"]{min-height:0!important;height:200px!important;overflow:hidden!important;display:flex!important;justify-content:center!important}
+#certificates .meta-credential-pair .meta-credential-panel iframe{transform:scale(.74);transform-origin:top center}
+#certificates .meta-credential-pair .meta-credential-panel>div[style*="180px"]{font-size:11px!important}
+#certificates .meta-credential-pair .meta-specialization .meta-credential-panel>.canva-slide-wide{height:100%!important;max-height:100%!important;display:flex!important;justify-content:center!important;align-items:center!important;transform:none!important}
+#certificates .meta-credential-pair .meta-specialization .meta-credential-panel .meta-cert-crop{height:100%!important;max-height:100%!important;flex:1!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important}
+#certificates .meta-credential-pair .meta-specialization .meta-credential-panel canvas[data-certificate-pdf]{width:auto!important;height:auto!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;margin:auto!important;transform:none!important}
+#certificates .meta-credential-pair>.cert-category>.meta-credential-title{font-size:.76rem!important;line-height:1.4!important;font-weight:600!important}
+@media(max-width:900px){#certificates .meta-credential-pair{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:480px){#certificates .meta-credential-pair{grid-template-columns:minmax(0,1fr)!important}}
 </style></body>
 </html>
